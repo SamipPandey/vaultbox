@@ -664,12 +664,6 @@ The framework is designed for evaluation on a representative Linux host or virtu
 
 ---
 
-<p align="center">
-  <h3>🛡️ VaultBox — Your Data. Your Backups. Your Control.</h3>
-  <strong>Built with ❤️ by Samip Pandey</strong>
-  <br/>
-  <a href="https://github.com/SamipPandey/vaultbox">⭐ Star the Repository on GitHub</a>
-</p>
 
 ## 📜 License
 
@@ -696,3 +690,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 **Full License:** [MIT License](LICENSE)
+
+
+<p align="center">
+  <h3>🛡️ VaultBox — Your Data. Your Backups. Your Control.</h3>
+  <strong>Built with ❤️ by Samip Pandey</strong>
+  <br/>
+  <a href="https://github.com/SamipPandey/vaultbox">⭐ Star the Repository on GitHub>
+</p>
